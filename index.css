@@ -1,0 +1,343 @@
+.lp-root {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    font-size: 13px;
+    background: var(--b3-theme-background);
+}
+
+/* ---------- 第一行：查询标签页 ---------- */
+
+.lp-tabs {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 30px;
+    padding: 0 6px;
+    border-bottom: 1px solid var(--b3-border-color);
+    background: var(--b3-theme-surface);
+}
+
+.lp-tab-group {
+    display: flex;
+    align-items: stretch;
+    height: 100%;
+    gap: 2px;
+    flex: 0 0 auto;
+}
+
+.lp-tab {
+    display: flex;
+    align-items: center;
+    padding: 0 8px;
+    cursor: pointer;
+    font-size: 12px;
+    color: var(--b3-theme-on-surface-variant);
+    border-bottom: 2px solid transparent;
+    border-radius: var(--b3-border-radius) var(--b3-border-radius) 0 0;
+    user-select: none;
+}
+
+.lp-tab:hover {
+    color: var(--b3-theme-on-background);
+    background: var(--b3-list-hover);
+}
+
+.lp-tab--active {
+    color: var(--b3-theme-primary);
+    border-bottom-color: var(--b3-theme-primary);
+    font-weight: 600;
+}
+
+.lp-entity {
+    flex: 1;
+    min-width: 0;
+    text-align: right;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 12px;
+    color: var(--b3-theme-on-surface-variant);
+}
+
+/* ---------- 第二行：视图与工具 ---------- */
+
+.lp-tools {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    height: 30px;
+    padding: 0 6px;
+    border-bottom: 1px solid var(--b3-border-color);
+}
+
+.lp-views {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    flex: 0 0 auto;
+}
+
+.lp-view,
+.lp-icon-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 22px;
+    padding: 0;
+    border: 0;
+    border-radius: var(--b3-border-radius);
+    background: transparent;
+    color: var(--b3-theme-on-surface-variant);
+    cursor: pointer;
+}
+
+.lp-view:hover,
+.lp-icon-btn:hover {
+    background: var(--b3-list-hover);
+    color: var(--b3-theme-on-background);
+}
+
+.lp-view--active {
+    color: var(--b3-theme-primary);
+    background: var(--b3-theme-primary-lightest);
+}
+
+.lp-view--active:hover {
+    color: var(--b3-theme-primary);
+    background: var(--b3-theme-primary-lightest);
+}
+
+.lp-filter {
+    flex: 1;
+    min-width: 0;
+    height: 22px;
+    font-size: 12px;
+    padding: 0 6px;
+}
+
+/* ---------- 内容区 ---------- */
+
+.lp-body {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: auto;
+}
+
+.lp-list {
+    padding: 4px;
+}
+
+.lp-group {
+    margin-bottom: 1px;
+}
+
+.lp-toggle {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 2px;
+    height: 22px;
+    color: var(--b3-theme-on-surface-variant);
+    transition: transform .15s ease;
+}
+
+.lp-toggle:hover {
+    color: var(--b3-theme-on-background);
+}
+
+.lp-toggle--open {
+    transform: rotate(90deg);
+}
+
+.lp-item__text {
+    flex: 1;
+    min-width: 0;
+}
+
+.lp-item__count {
+    flex: 0 0 auto;
+    min-width: 16px;
+    text-align: right;
+    font-size: 12px;
+    color: var(--b3-theme-on-surface-variant);
+}
+
+.lp-children {
+    padding: 0 0 2px 20px;
+}
+
+.lp-child {
+    padding: 2px 6px;
+    border-radius: var(--b3-border-radius);
+    cursor: pointer;
+    color: var(--b3-theme-on-surface-variant);
+    font-size: 12px;
+    line-height: 18px;
+}
+
+.lp-child:hover {
+    background: var(--b3-list-hover);
+    color: var(--b3-theme-on-background);
+}
+
+.lp-child__text {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.lp-child--muted {
+    cursor: default;
+    font-size: 11px;
+    opacity: .7;
+}
+
+.lp-child--muted:hover {
+    background: transparent;
+    color: var(--b3-theme-on-surface-variant);
+}
+
+/* ---------- 表格视图 ---------- */
+
+.lp-table-wrap {
+    padding: 0;
+    overflow: auto;
+}
+
+.lp-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    table-layout: fixed;
+}
+
+.lp-table th {
+    text-align: left;
+    font-weight: 500;
+    font-size: 12px;
+    color: var(--b3-theme-on-surface-variant);
+    height: 28px;
+    padding: 0 8px;
+    border-bottom: 1px solid var(--b3-border-color);
+    border-right: 1px solid var(--b3-border-color);
+    position: sticky;
+    top: 0;
+    background: var(--b3-theme-surface);
+    white-space: nowrap;
+}
+
+.lp-table th:last-child {
+    border-right: 0;
+}
+
+.lp-table td {
+    height: 28px;
+    padding: 0 8px;
+    border-bottom: 1px solid var(--b3-border-color);
+    border-right: 1px solid var(--b3-border-color);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 12px;
+    color: var(--b3-theme-on-background);
+}
+
+.lp-table td:last-child {
+    border-right: 0;
+}
+
+.lp-table tbody tr {
+    cursor: pointer;
+}
+
+.lp-table tbody tr:hover {
+    background: var(--b3-list-hover);
+}
+
+.lp-table__main {
+    width: 46%;
+}
+
+.lp-table__dim {
+    color: var(--b3-theme-on-surface-variant);
+}
+
+/* ---------- 看板视图 ---------- */
+
+.lp-board {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px;
+    min-height: 100%;
+}
+
+.lp-col {
+    flex: 0 0 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 6px;
+    border-radius: var(--b3-border-radius);
+    background: var(--b3-theme-surface);
+}
+
+.lp-col__head {
+    display: flex;
+    align-items: center;
+    height: 22px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--b3-theme-on-surface-variant);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.lp-card {
+    padding: 6px 8px;
+    border-radius: var(--b3-border-radius);
+    background: var(--b3-theme-background);
+    border: 1px solid var(--b3-border-color);
+    font-size: 12px;
+    line-height: 18px;
+    cursor: pointer;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+}
+
+.lp-card:hover {
+    border-color: var(--b3-theme-primary);
+}
+
+/* ---------- 状态栏与提示 ---------- */
+
+.lp-foot {
+    flex: 0 0 auto;
+    padding: 3px 8px;
+    border-top: 1px solid var(--b3-border-color);
+    font-size: 12px;
+    color: var(--b3-theme-on-surface-variant);
+    background: var(--b3-theme-surface);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.lp-tip {
+    padding: 12px;
+    color: var(--b3-theme-on-surface-variant);
+    font-size: 12px;
+}
+
+.lp-error {
+    color: var(--b3-theme-error);
+}

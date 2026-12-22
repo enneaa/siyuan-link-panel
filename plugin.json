@@ -1,0 +1,23 @@
+{
+  "name": "siyuan-link-panel",
+  "author": "enneaa",
+  "version": "0.3.0",
+  "minAppVersion": "3.8.10",
+  "frontends": [
+    "desktop",
+    "desktop-window"
+  ],
+  "disabledInPublish": true,
+  "displayName": {
+    "default": "Link Panel",
+    "zh-CN": "关联信息面板"
+  },
+  "description": {
+    "default": "A sidebar panel where query and view are orthogonal: backlinks, tag mentions or custom SQL, shown as list, table or board.",
+    "zh-CN": "侧栏面板：查询与视图正交——反链、标签提及或自定义 SQL，用列表、表格或看板呈现。"
+  },
+  "url": "https://github.com/enneaa/siyuan-link-panel",
+  "readme": {
+    "default": "README.md"
+  }
+}
